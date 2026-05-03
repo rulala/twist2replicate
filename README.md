@@ -5,7 +5,7 @@ This repository is a clean workspace for reproducing:
 - Paper: `TWIST2: Scalable, Portable, and Holistic Humanoid Data Collection System`
 - arXiv: `2511.02832`
 - Project page: <https://yanjieze.com/TWIST2/>
-- Official code: <https://github.com/amazon-far/TWIST2>
+- Original code: <https://github.com/amazon-far/TWIST2>
 
 ## Current status
 
