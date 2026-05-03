@@ -33,15 +33,10 @@ There is also a local environment mismatch right now:
 
 ## What this repo will contain
 
-This repo is meant to hold:
-
 - reproduction notes
 - environment/setup scripts
 - patches or fixes we make while reproducing
 - our own documentation and experiments
 
-See [docs/twist2-reproduction.md](/Users/rulaawad/Documents/New%20project/docs/twist2-reproduction.md) for the concrete plan.
+[docs/twist2-reproduction.md](/Users/rulaawad/Documents/New%20project/docs/twist2-reproduction.md) 
 
-## GitHub later
-
-Yes, we can push this to your GitHub later. I have not configured any remote and I have not pushed anything.
