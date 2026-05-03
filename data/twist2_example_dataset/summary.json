@@ -1,0 +1,30 @@
+{
+  "episodes": [
+    {
+      "episode_dir": "data/twist2_example_dataset/episode_0000",
+      "frames": 416,
+      "fps": 29.87626854359289,
+      "source": "0807_yanjie_walk_001.pkl"
+    },
+    {
+      "episode_dir": "data/twist2_example_dataset/episode_0001",
+      "frames": 399,
+      "fps": 29.873133619225488,
+      "source": "0807_yanjie_walk_002.pkl"
+    },
+    {
+      "episode_dir": "data/twist2_example_dataset/episode_0002",
+      "frames": 490,
+      "fps": 29.876635954452137,
+      "source": "0807_yanjie_walk_003.pkl"
+    },
+    {
+      "episode_dir": "data/twist2_example_dataset/episode_0003",
+      "frames": 380,
+      "fps": 29.7623376444417,
+      "source": "0807_yanjie_walk_004.pkl"
+    }
+  ],
+  "num_episodes": 4,
+  "total_frames": 1685
+}

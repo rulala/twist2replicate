@@ -1,0 +1,28 @@
+{
+  "dataset_root": "data/twist2_example_dataset",
+  "num_samples": 1681,
+  "feature_dim": 57,
+  "target_dim": 51,
+  "train_episodes": [
+    "episode_0000",
+    "episode_0001",
+    "episode_0002"
+  ],
+  "val_episodes": [
+    "episode_0003"
+  ],
+  "train_samples": 1302,
+  "val_samples": 379,
+  "train_metrics": {
+    "mse": 0.0038628925407017565,
+    "mae": 0.015331867518829787,
+    "body_mse": 0.005628786273593988,
+    "body_mae": 0.022340721241723406
+  },
+  "val_metrics": {
+    "mse": 0.8214988811801619,
+    "mae": 0.10006624315232378,
+    "body_mse": 1.1970412268625217,
+    "body_mae": 0.1458108114505289
+  }
+}

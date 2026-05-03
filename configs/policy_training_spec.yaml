@@ -1,0 +1,69 @@
+pipeline:
+  name: twist2_high_level_bc
+  objective: train_a_high_level_policy_from_teleop_and_controller_data
+  control_strategy: hierarchical
+  low_level_controller: frozen
+
+data:
+  episode_root: data/twist2_demonstrations
+  image_key: rgb
+  state_keys:
+    - state_body
+    - state_hand_left
+    - state_hand_right
+    - state_neck
+  action_keys:
+    - action_body
+    - action_hand_left
+    - action_hand_right
+    - action_neck
+  timestamp_keys:
+    - t_img
+    - t_state
+    - t_action
+  target_horizon: 8
+  observation_history: 4
+  sample_rate_hz: 30
+
+model:
+  image_encoder: resnet18
+  proprio_encoder: mlp
+  temporal_backbone: transformer
+  hidden_dim: 256
+  num_layers: 4
+  separate_heads: true
+  predict_state_delta: false
+
+training:
+  stage_1:
+    name: proprio_bc
+    use_images: false
+    losses:
+      - body_action_mse
+      - hand_action_mse
+      - neck_action_mse
+  stage_2:
+    name: vision_bc
+    use_images: true
+    losses:
+      - body_action_mse
+      - hand_action_mse
+      - neck_action_mse
+      - next_state_prediction
+  optimizer:
+    name: adamw
+    lr: 0.0001
+    weight_decay: 0.0001
+  batch_size: 16
+  num_epochs: 100
+
+evaluation:
+  metrics:
+    - body_action_mse
+    - hand_action_mse
+    - neck_action_mse
+    - rollout_state_error
+    - grasp_event_f1
+  deployment_target:
+    - sim_first
+    - real_later
