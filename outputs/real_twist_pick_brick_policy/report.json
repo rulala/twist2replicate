@@ -1,0 +1,36 @@
+{
+  "dataset_root": "real_data/1022_charlie_pick_brick",
+  "episodes": {
+    "episode_0000": 417,
+    "episode_0001": 373
+  },
+  "num_samples": 790,
+  "feature_dim": 63,
+  "target_dim": 51,
+  "train_episodes": [
+    "episode_0000"
+  ],
+  "val_episodes": [
+    "episode_0001"
+  ],
+  "train_samples": 417,
+  "val_samples": 373,
+  "train_metrics": {
+    "mse": 2.0493035686922837e-05,
+    "mae": 0.0017213970094174037,
+    "body_mse": 3.5769357184412442e-06,
+    "body_mae": 0.000890512811489256,
+    "hand_left_mse": 0.0,
+    "hand_right_mse": 0.00012784083127017585,
+    "neck_mse": 1.2533125498195091e-05
+  },
+  "val_metrics": {
+    "mse": 0.22650769295266243,
+    "mae": 0.21316043598326245,
+    "body_mse": 0.012496345347015853,
+    "body_mae": 0.0719534514022092,
+    "hand_left_mse": 1.4633979288647625,
+    "hand_right_mse": 0.12272961896468482,
+    "neck_mse": 0.005813709317049016
+  }
+}
